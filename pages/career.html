@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career Exploration | Muhammad Ridhwan E-Portfolio</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    .career-banner { background: var(--navy); border-radius: 16px; padding: 2.5rem; display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: center; margin-bottom: 1.5rem; }
+    .career-banner h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: #fff; margin: 0.75rem 0; }
+    .career-banner p { font-size: 0.9rem; color: rgba(255,255,255,0.65); line-height: 1.7; }
+    .career-banner-right { display: flex; flex-direction: column; gap: 0.75rem; min-width: 155px; }
+    .career-stat { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius); padding: 0.75rem 1rem; text-align: center; }
+    .career-stat-num { display: block; font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--gold); font-weight: 600; margin-bottom: 2px; }
+    .career-stat-label { font-size: 0.7rem; color: rgba(255,255,255,0.5); }
+    @media (max-width: 768px) { .career-banner { grid-template-columns: 1fr; } .career-banner-right { flex-direction: row; flex-wrap: wrap; } .career-stat { flex: 1; min-width: 100px; } }
+  </style>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">MR<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="plan.html">Dev Plan</a></li>
+      <li><a href="evidence.html">Evidence</a></li>
+      <li><a href="reflection.html">Reflection</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <span class="page-label">Section A — Career Exploration</span>
+  <h1>Understanding the Field</h1>
+  <p>Exploring the role of a Network Security Analyst and its relevance in modern cybersecurity.</p>
+</div>
+
+<section>
+  <div class="container">
+    <p class="section-label">Chosen Role</p>
+    <h2 class="section-title">Network Security Analyst</h2>
+
+    <div class="career-banner">
+      <div>
+        <span class="badge">Chosen Career Role</span>
+        <h3>Network Security Analyst</h3>
+        <p>
+          A Network Security Analyst is responsible for protecting an organisation's computer
+          networks and systems from cyber threats. They monitor network traffic, investigate
+          security breaches, implement defensive measures, and ensure that security policies
+          are enforced across the organisation's infrastructure. This role sits at the heart
+          of any organisation's cybersecurity defence strategy.
+        </p>
+      </div>
+      <div class="career-banner-right">
+        <div class="career-stat">
+          <span class="career-stat-num">High</span>
+          <span class="career-stat-label">Job Demand in MY</span>
+        </div>
+        <div class="career-stat">
+          <span class="career-stat-num">RM4–8K</span>
+          <span class="career-stat-label">Starting Salary</span>
+        </div>
+        <div class="career-stat">
+          <span class="career-stat-num">Growing</span>
+          <span class="career-stat-label">Industry Outlook</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">🛡️</div>
+        <h3>Job Responsibilities</h3>
+        <ul class="bullet-list">
+          <li>Monitor network traffic for suspicious activity and intrusions</li>
+          <li>Investigate and respond to security incidents and breaches</li>
+          <li>Configure and manage firewalls, IDS/IPS systems</li>
+          <li>Conduct vulnerability assessments and penetration tests</li>
+          <li>Develop and enforce network security policies</li>
+          <li>Produce security reports and documentation for management</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔧</div>
+        <h3>Required Skills</h3>
+        <ul class="bullet-list">
+          <li>Network protocols — TCP/IP, DNS, HTTP, SSL/TLS</li>
+          <li>Firewall and IDS/IPS configuration and management</li>
+          <li>SIEM tools — Splunk, IBM QRadar, Microsoft Sentinel</li>
+          <li>Scripting — Python, Bash for security automation</li>
+          <li>Vulnerability scanning — Nmap, Nessus, OpenVAS</li>
+          <li>Incident response and digital forensics basics</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-icon">🌐</div>
+        <h3>Relevance to Modern Cybersecurity</h3>
+        <p>
+          With the rise of cloud computing, remote work, and increasingly sophisticated
+          cyberattacks, Network Security Analysts are more critical than ever. In Malaysia,
+          the growth of digital infrastructure — from banking to government systems — has
+          created strong demand for professionals who can protect networks from threats
+          such as ransomware, DDoS attacks, and insider threats. NACSA and CyberSecurity
+          Malaysia actively recruit professionals in this field.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="container">
+    <p class="section-label">Why This Role</p>
+    <h2 class="section-title">Connection to My Background</h2>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">🎯</div>
+        <h3>FYP Alignment</h3>
+        <p>My Final Year Project — building a rule-based IDS for an online game — directly mirrors the core work of a Network Security Analyst: detecting anomalies, defining threat rules, and monitoring system behaviour in real time.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📡</div>
+        <h3>Academic Foundation</h3>
+        <p>My degree in Computer Network Security at UniSZA provides the theoretical and practical foundation needed for this role — covering network protocols, system security, cryptography, and intrusion detection concepts.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🚀</div>
+        <h3>Career Potential</h3>
+        <p>Starting as a Network Security Analyst opens pathways to senior roles such as Security Engineer, SOC Lead, or Chief Information Security Officer (CISO) — providing a clear long-term career trajectory in cybersecurity.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2027 <span>Muhammad Ridhwan Bin Yusof</span> · CSA30203 E-Portfolio · UniSZA</p>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

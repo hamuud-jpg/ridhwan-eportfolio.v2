@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evidence of Learning | Muhammad Ridhwan E-Portfolio</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    .evidence-banner { background: var(--navy); border-radius: 16px; padding: 2.5rem; display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: start; margin-bottom: 2.5rem; }
+    .evidence-banner h3 { font-family: 'Playfair Display', serif; font-size: 1.3rem; color: #fff; margin: 0.75rem 0; line-height: 1.4; }
+    .evidence-banner p { font-size: 0.875rem; color: rgba(255,255,255,0.65); line-height: 1.7; margin-bottom: 1.25rem; }
+    .evidence-banner-right { display: flex; flex-direction: column; gap: 0.6rem; min-width: 200px; }
+    .fyp-stat { display: flex; align-items: center; gap: 0.75rem; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius); padding: 0.65rem 1rem; font-size: 0.82rem; color: rgba(255,255,255,0.8); }
+    .evidence-banner .skill-tag { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: rgba(255,255,255,0.85); }
+    .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+    .project-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: box-shadow 0.2s, transform 0.2s; }
+    .project-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px); }
+    .project-img-wrap { height: 210px; overflow: hidden; background: var(--bg-light); }
+    .project-img-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 0.3s; }
+    .project-card:hover .project-img-wrap img { transform: scale(1.03); }
+    .project-card-body { padding: 1.5rem; }
+    .project-cat { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); background: var(--gold-light); padding: 3px 10px; border-radius: 100px; }
+    .project-card-body h3 { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--navy); margin: 0.65rem 0 0.5rem; line-height: 1.35; }
+    .project-card-body p { font-size: 0.85rem; color: var(--slate); line-height: 1.65; margin-bottom: 0.75rem; }
+    @media (max-width: 900px) { .evidence-banner { grid-template-columns: 1fr; } .evidence-banner-right { flex-direction: row; flex-wrap: wrap; } .fyp-stat { flex: 1; min-width: 140px; } }
+  </style>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">MR<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="plan.html">Dev Plan</a></li>
+      <li><a href="evidence.html">Evidence</a></li>
+      <li><a href="reflection.html">Reflection</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <span class="page-label">Section D — Evidence of Learning</span>
+  <h1>Projects & Academic Work</h1>
+  <p>Real projects that demonstrate hands-on cybersecurity and technical knowledge.</p>
+</div>
+
+<section>
+  <div class="container">
+    <p class="section-label">Final Year Project</p>
+    <h2 class="section-title">Flagship Project</h2>
+
+    <div class="evidence-banner">
+      <div>
+        <span class="badge">Final Year Project — 2025–2027 (Ongoing)</span>
+        <h3>Intrusion Detection System for Online Stickman Fighting Game Using Rule-Based Detection</h3>
+        <p>
+          Developed a rule-based IDS embedded in an online Unity multiplayer game using Photon PUN 2
+          and Firebase. The system monitors real-time gameplay behaviour and flags anomalies such as
+          speed hacks, god mode exploits, and rapid-hit attacks. Includes an admin panel for monitoring
+          flagged players and a complete ban management system with PlayerPrefs persistence.
+        </p>
+        <div class="tag-row">
+          <span class="skill-tag">Unity C#</span>
+          <span class="skill-tag">Photon PUN 2</span>
+          <span class="skill-tag">Firebase</span>
+          <span class="skill-tag">Rule-Based IDS</span>
+          <span class="skill-tag">Real-Time Detection</span>
+          <span class="skill-tag">Admin Panel</span>
+        </div>
+      </div>
+      <div class="evidence-banner-right">
+        <div class="fyp-stat"><span>🎮</span><span>Online Multiplayer Game</span></div>
+        <div class="fyp-stat"><span>🛡️</span><span>Rule-Based Detection Engine</span></div>
+        <div class="fyp-stat"><span>📊</span><span>Admin Monitoring Panel</span></div>
+        <div class="fyp-stat"><span>🔨</span><span>Ban Management System</span></div>
+        <div class="fyp-stat"><span>📁</span><span>Data Logger & Reporting</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="container">
+    <p class="section-label">Academic Projects</p>
+    <h2 class="section-title">Other Projects</h2>
+    <div class="project-grid">
+
+      <div class="project-card">
+        <div class="project-img-wrap">
+          <img src="../assets/wireshark.png" alt="Wireshark Network Analysis Project" loading="lazy" />
+        </div>
+        <div class="project-card-body">
+          <span class="project-cat">Network Analysis</span>
+          <h3>Wireshark Packet Analysis</h3>
+          <p>
+            Analysed live FTP network traffic using Wireshark to identify TCP handshake sequences
+            and OSI layer information. Demonstrated understanding of Layer 2 MAC addressing,
+            Layer 3 IP routing, and Layer 4 port-level communication across real network packets.
+          </p>
+          <div class="tag-row">
+            <span class="skill-tag">Wireshark</span>
+            <span class="skill-tag">TCP/IP</span>
+            <span class="skill-tag">OSI Model</span>
+            <span class="skill-tag">FTP Analysis</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img-wrap">
+          <img src="../assets/cloud_comp.jpeg" alt="Cloud Monitoring Grafana Project" loading="lazy" />
+        </div>
+        <div class="project-card-body">
+          <span class="project-cat">Cloud Computing</span>
+          <h3>Scalable Monitoring Across Multiple VMs</h3>
+          <p>
+            Set up a cloud-based infrastructure monitoring system using Grafana and Prometheus
+            across multiple virtual machines. Monitored real-time CPU usage, RAM, network traffic,
+            and disk space metrics to ensure system health and operational visibility.
+          </p>
+          <div class="tag-row">
+            <span class="skill-tag">Grafana</span>
+            <span class="skill-tag">Prometheus</span>
+            <span class="skill-tag">VM Monitoring</span>
+            <span class="skill-tag">Cloud Infrastructure</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img-wrap">
+          <img src="../assets/juiceshop_sql.png" alt="SQL Injection JuiceShop Project" loading="lazy" />
+        </div>
+        <div class="project-card-body">
+          <span class="project-cat">Web Security Testing</span>
+          <h3>SQL Injection & Authentication Testing (JuiceShop)</h3>
+          <p>
+            Conducted web security testing on OWASP JuiceShop. Tested authentication mechanisms
+            including password quality validation, username enumeration vulnerabilities, and SQL
+            injection attack vectors to evaluate the application's security posture and defences.
+          </p>
+          <div class="tag-row">
+            <span class="skill-tag">SQL Injection</span>
+            <span class="skill-tag">OWASP</span>
+            <span class="skill-tag">Auth Testing</span>
+            <span class="skill-tag">Web Security</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2027 <span>Muhammad Ridhwan Bin Yusof</span> · CSA30203 E-Portfolio · UniSZA</p>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

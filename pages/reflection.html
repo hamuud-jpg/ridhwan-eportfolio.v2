@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Reflection | Muhammad Ridhwan E-Portfolio</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    .company-banner { background: var(--navy); border-radius: 16px; padding: 2rem 2.5rem; display: flex; gap: 2rem; align-items: center; margin-bottom: 2.5rem; }
+    .company-logo-box { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 1.5rem; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 0.4rem; min-width: 140px; font-size: 2.5rem; flex-shrink: 0; }
+    .company-logo-box strong { font-size: 0.9rem; color: var(--gold); font-family: 'Playfair Display', serif; }
+    .company-logo-box small { font-size: 0.7rem; color: rgba(255,255,255,0.4); }
+    .company-banner-text p { font-size: 0.9rem; color: rgba(255,255,255,0.7); line-height: 1.7; }
+    .reflection-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .reflection-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; box-shadow: var(--shadow); transition: box-shadow 0.2s, transform 0.2s; }
+    .reflection-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px); }
+    .reflection-num { font-family: 'Playfair Display', serif; font-size: 2.25rem; color: var(--gold); opacity: 0.25; font-weight: 700; line-height: 1; margin-bottom: 0.5rem; }
+    .reflection-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--navy); margin-bottom: 0.75rem; }
+    .reflection-card p { font-size: 0.875rem; color: var(--slate); line-height: 1.75; }
+    .sw-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0.75rem; }
+    .sw-col-label { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.05em; margin-bottom: 0.6rem; }
+    .sw-label-strength { color: #2D7D46; }
+    .sw-label-weakness { color: #C0392B; }
+    @media (max-width: 900px) { .reflection-grid { grid-template-columns: 1fr; } .company-banner { flex-direction: column; } }
+  </style>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">MR<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="plan.html">Dev Plan</a></li>
+      <li><a href="evidence.html">Evidence</a></li>
+      <li><a href="reflection.html">Reflection</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <span class="page-label">Section E — Personal Reflection</span>
+  <h1>Dream Company Reflection</h1>
+  <p>An honest, personal reflection on my career aspirations and what I bring to the table.</p>
+</div>
+
+<section>
+  <div class="container">
+    <p class="section-label">Dream Company</p>
+    <h2 class="section-title">Petronas Digital</h2>
+
+    <div class="company-banner">
+      <div class="company-logo-box">
+        <span>⛽</span>
+        <strong>Petronas Digital</strong>
+        <small>Dream Company</small>
+      </div>
+      <div class="company-banner-text">
+        <p>
+          Petronas Digital is the technology and digitalisation arm of PETRONAS — Malaysia's
+          national oil company. It is responsible for driving the group's digital transformation
+          across all business units, handling large-scale IT infrastructure, cybersecurity,
+          cloud platforms, and data-driven solutions that support one of Malaysia's most
+          critical national assets. Working here means contributing to the security of
+          infrastructure that powers the entire nation.
+        </p>
+      </div>
+    </div>
+
+    <div class="reflection-grid">
+
+      <div class="reflection-card">
+        <div class="reflection-num">01</div>
+        <h3>Why Do I Want to Work Here?</h3>
+        <p>
+          Petronas Digital represents the ideal environment for me to grow as a cybersecurity
+          professional. As the digital backbone of Malaysia's national oil company, it operates
+          at a scale and complexity that few other organisations match. Working here would expose
+          me to enterprise-level network security challenges, critical infrastructure protection,
+          and cutting-edge digital technologies — experiences that are difficult to replicate
+          elsewhere. The opportunity to contribute to securing a national asset while continuously
+          developing my skills makes Petronas Digital my top career destination.
+        </p>
+      </div>
+
+      <div class="reflection-card">
+        <div class="reflection-num">02</div>
+        <h3>What Value Can I Bring?</h3>
+        <p>
+          I bring a solid foundation in intrusion detection and rule-based threat monitoring,
+          developed through my Final Year Project. My hands-on experience with network analysis
+          (Wireshark), web security testing (OWASP JuiceShop), and cloud infrastructure monitoring
+          (Grafana/Prometheus) demonstrates my ability to work across multiple layers of a
+          security environment. Additionally, my multilingual ability — Bahasa Melayu, English,
+          and Mandarin — enables effective communication within diverse teams, which is valuable
+          in a large national organisation like Petronas Digital.
+        </p>
+      </div>
+
+      <div class="reflection-card">
+        <div class="reflection-num">03</div>
+        <h3>Why Should You Hire Me?</h3>
+        <p>
+          I am a motivated, adaptable graduate with practical cybersecurity experience that goes
+          beyond textbook knowledge. My FYP required me to independently design, develop, and
+          test a real IDS system — demonstrating initiative, problem-solving, and technical
+          execution under academic pressure. I have also worked in fast-paced environments
+          (Taco Bell, ECRL Project), building resilience, time management, and teamwork
+          skills. I am ready to learn quickly, take ownership of responsibilities, and
+          contribute meaningfully from day one.
+        </p>
+      </div>
+
+      <div class="reflection-card">
+        <div class="reflection-num">04</div>
+        <h3>What Skills Make Me Suitable?</h3>
+        <ul class="bullet-list">
+          <li><strong>IDS/IPS knowledge</strong> — built a complete rule-based detection system from scratch</li>
+          <li><strong>Network analysis</strong> — proficient with Wireshark and TCP/IP protocol analysis</li>
+          <li><strong>Security testing</strong> — conducted SQL injection and authentication vulnerability assessments</li>
+          <li><strong>Python scripting</strong> — capable of automating security monitoring tasks</li>
+          <li><strong>Cloud monitoring</strong> — hands-on experience with Grafana and Prometheus across VMs</li>
+          <li><strong>Multilingual</strong> — communicates in Bahasa Melayu, English, and Mandarin</li>
+        </ul>
+      </div>
+
+      <div class="reflection-card">
+        <div class="reflection-num">05</div>
+        <h3>Strengths & Weaknesses</h3>
+        <div class="sw-grid">
+          <div>
+            <p class="sw-col-label sw-label-strength">✦ STRENGTHS</p>
+            <ul class="bullet-list">
+              <li>Strong IDS and network security foundation</li>
+              <li>Hands-on project experience across 4 projects</li>
+              <li>Multilingual — 3 languages</li>
+              <li>Self-driven and adaptable learner</li>
+              <li>Attention to detail in security analysis</li>
+            </ul>
+          </div>
+          <div>
+            <p class="sw-col-label sw-label-weakness">✦ WEAKNESSES</p>
+            <ul class="bullet-list">
+              <li>No industry certifications yet</li>
+              <li>Limited enterprise SIEM experience</li>
+              <li>Still developing incident response skills</li>
+              <li>Limited real-world IT work experience</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="reflection-card">
+        <div class="reflection-num">06</div>
+        <h3>Why Would a Company Choose Me?</h3>
+        <p>
+          Companies invest in candidates who show genuine initiative and practical ability —
+          not just academic results. My FYP demonstrates that I can take a real security
+          problem, design a solution, and implement it end-to-end independently. My project
+          portfolio shows exposure to network analysis, cloud monitoring, and web security —
+          giving me a broader skill set than most fresh graduates. I am committed to continuous
+          learning, planning to pursue Security+ certification, and I bring the right attitude
+          and work ethic to grow into a long-term asset for any cybersecurity team.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2027 <span>Muhammad Ridhwan Bin Yusof</span> · CSA30203 E-Portfolio · UniSZA</p>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

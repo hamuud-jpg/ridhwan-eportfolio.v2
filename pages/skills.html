@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills Assessment | Muhammad Ridhwan E-Portfolio</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    .skills-grid-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+    .skill-bar-item { margin-bottom: 1rem; }
+    .skill-bar-label { display: flex; justify-content: space-between; font-size: 0.82rem; color: var(--navy); font-weight: 500; margin-bottom: 4px; }
+    .skill-bar-track { background: var(--border); border-radius: 100px; height: 7px; overflow: hidden; }
+    .skill-bar-fill { height: 100%; background: linear-gradient(90deg, var(--navy), var(--gold)); border-radius: 100px; transition: width 1s ease; }
+    .soft-item { display: flex; gap: 0.75rem; align-items: flex-start; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 0.85rem 1rem; margin-bottom: 0.75rem; }
+    .soft-icon { font-size: 1.25rem; flex-shrink: 0; }
+    .soft-item strong { font-size: 0.875rem; color: var(--navy); display: block; margin-bottom: 2px; }
+    .soft-item p { font-size: 0.8rem; color: var(--slate); }
+    .gap-table { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+    .gap-header { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; padding: 0.65rem 1rem; background: var(--navy); font-size: 0.78rem; font-weight: 600; color: rgba(255,255,255,0.7); gap: 0.5rem; }
+    .gap-row { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; padding: 0.65rem 1rem; font-size: 0.82rem; border-top: 1px solid var(--border); align-items: center; gap: 0.5rem; background: var(--bg-card); transition: background 0.15s; }
+    .gap-row:hover { background: var(--bg-light); }
+    .gap-row span:first-child { color: var(--navy); font-weight: 500; }
+    .tag-green { background: #D1FAE5; color: #065F46; padding: 2px 8px; border-radius: 100px; font-size: 0.72rem; font-weight: 500; text-align: center; }
+    .tag-red { background: #FEE2E2; color: #991B1B; padding: 2px 8px; border-radius: 100px; font-size: 0.72rem; font-weight: 500; text-align: center; }
+    .tag-gold { background: var(--gold-light); color: var(--gold); padding: 2px 8px; border-radius: 100px; font-size: 0.72rem; font-weight: 500; text-align: center; }
+    .tag-low { background: #D1FAE5; color: #065F46; padding: 2px 8px; border-radius: 100px; font-size: 0.72rem; font-weight: 500; text-align: center; }
+    .tag-med { background: #FEF3C7; color: #92400E; padding: 2px 8px; border-radius: 100px; font-size: 0.72rem; font-weight: 500; text-align: center; }
+    .tag-high-gap { background: #FEE2E2; color: #9A3412; padding: 2px 8px; border-radius: 100px; font-size: 0.72rem; font-weight: 500; text-align: center; }
+    @media (max-width: 900px) { .skills-grid-2col { grid-template-columns: 1fr; gap: 2.5rem; } }
+    @media (max-width: 768px) { .gap-header, .gap-row { font-size: 0.72rem; padding: 0.5rem 0.75rem; } }
+  </style>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">MR<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="plan.html">Dev Plan</a></li>
+      <li><a href="evidence.html">Evidence</a></li>
+      <li><a href="reflection.html">Reflection</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <span class="page-label">Section B — Skills Assessment</span>
+  <h1>Personal Skills Assessment</h1>
+  <p>An honest evaluation of my current technical and soft skills compared to industry expectations.</p>
+</div>
+
+<section>
+  <div class="container">
+    <div class="skills-grid-2col">
+      <div>
+        <p class="section-label">Technical Skills</p>
+        <h2 class="section-title" style="margin-bottom:1.5rem;">Current Skill Levels</h2>
+
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Network Security Fundamentals</span><span>75%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:75%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Intrusion Detection (Rule-Based)</span><span>80%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:80%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Python</span><span>70%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:70%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>C# (Unity)</span><span>65%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:65%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Java</span><span>55%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:55%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Wireshark / Packet Analysis</span><span>65%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:65%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Web Security Testing (Burp Suite)</span><span>55%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:55%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Kali Linux / CLI</span><span>60%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:60%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Cloud Monitoring (Grafana/Prometheus)</span><span>50%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:50%"></div></div>
+        </div>
+
+        <h3 class="sub-title" style="margin-top:2.5rem;">Soft Skills</h3>
+        <div class="soft-item">
+          <span class="soft-icon">🤝</span>
+          <div>
+            <strong>Teamwork & Collaboration</strong>
+            <p>Experienced collaborating in academic group projects and team-based work environments.</p>
+          </div>
+        </div>
+        <div class="soft-item">
+          <span class="soft-icon">💬</span>
+          <div>
+            <strong>Communication</strong>
+            <p>Able to communicate effectively in Bahasa Melayu, English, and Mandarin across diverse settings.</p>
+          </div>
+        </div>
+        <div class="soft-item">
+          <span class="soft-icon">🧩</span>
+          <div>
+            <strong>Problem-Solving</strong>
+            <p>Strengthened through FYP development, security testing projects, and debugging complex systems.</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <p class="section-label">Gap Analysis</p>
+        <h2 class="section-title" style="margin-bottom:1rem;">Skills vs Industry Requirements</h2>
+        <p style="color:var(--slate); font-size:0.875rem; margin-bottom:1.5rem;">
+          Comparison of my current skill levels against what is expected for a junior Network Security Analyst role in Malaysia.
+        </p>
+        <div class="gap-table">
+          <div class="gap-header">
+            <span>Skill Area</span>
+            <span>Current</span>
+            <span>Required</span>
+            <span>Gap</span>
+          </div>
+          <div class="gap-row">
+            <span>IDS / IPS</span>
+            <span class="tag-green">Good</span>
+            <span class="tag-gold">High</span>
+            <span class="tag-low">Low</span>
+          </div>
+          <div class="gap-row">
+            <span>Network Protocols</span>
+            <span class="tag-green">Moderate</span>
+            <span class="tag-gold">High</span>
+            <span class="tag-med">Medium</span>
+          </div>
+          <div class="gap-row">
+            <span>SIEM Tools</span>
+            <span class="tag-red">Basic</span>
+            <span class="tag-gold">High</span>
+            <span class="tag-high-gap">High</span>
+          </div>
+          <div class="gap-row">
+            <span>Python Scripting</span>
+            <span class="tag-green">Moderate</span>
+            <span class="tag-gold">High</span>
+            <span class="tag-med">Medium</span>
+          </div>
+          <div class="gap-row">
+            <span>Certifications</span>
+            <span class="tag-red">None</span>
+            <span class="tag-gold">Security+/CCNA</span>
+            <span class="tag-high-gap">High</span>
+          </div>
+          <div class="gap-row">
+            <span>Incident Response</span>
+            <span class="tag-red">Basic</span>
+            <span class="tag-gold">High</span>
+            <span class="tag-high-gap">High</span>
+          </div>
+          <div class="gap-row">
+            <span>Vulnerability Scanning</span>
+            <span class="tag-red">Basic</span>
+            <span class="tag-gold">Medium</span>
+            <span class="tag-med">Medium</span>
+          </div>
+          <div class="gap-row">
+            <span>Web Security Testing</span>
+            <span class="tag-green">Moderate</span>
+            <span class="tag-gold">Medium</span>
+            <span class="tag-low">Low</span>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:1.5rem;">
+          <div class="card-icon">💡</div>
+          <h3>Key Takeaway</h3>
+          <p>My strongest areas are IDS/IPS and web security testing — directly from my FYP and academic projects. The biggest gaps are in enterprise SIEM tools, formal certifications, and incident response — areas I plan to address through my career development plan.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2027 <span>Muhammad Ridhwan Bin Yusof</span> · CSA30203 E-Portfolio · UniSZA</p>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career Development Plan | Muhammad Ridhwan E-Portfolio</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    .plan-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.5rem; margin-bottom: 3rem; }
+    .plan-col { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; box-shadow: var(--shadow); }
+    .phase-tag { display: inline-block; background: var(--gold-light); color: var(--gold); font-size: 0.72rem; font-weight: 600; padding: 3px 10px; border-radius: 100px; margin-bottom: 0.5rem; }
+    .plan-col h3 { font-family: 'Playfair Display', serif; font-size: 1.05rem; color: var(--navy); margin-bottom: 1rem; }
+    .plan-list { list-style: none; display: flex; flex-direction: column; gap: 0.45rem; }
+    .plan-list li { font-size: 0.85rem; color: var(--slate); padding-left: 1.35rem; position: relative; }
+    .plan-list li::before { content: '✓'; position: absolute; left: 0; color: var(--gold); font-size: 0.75rem; top: 3px; }
+    .cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+    @media (max-width: 900px) { .plan-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">MR<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="plan.html">Dev Plan</a></li>
+      <li><a href="evidence.html">Evidence</a></li>
+      <li><a href="reflection.html">Reflection</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <span class="page-label">Section C — Career Development Plan</span>
+  <h1>My Development Roadmap</h1>
+  <p>A structured, realistic plan to grow from a fresh graduate into a senior network security professional.</p>
+</div>
+
+<section>
+  <div class="container">
+    <p class="section-label">Timeline</p>
+    <h2 class="section-title">Short & Long-Term Goals</h2>
+
+    <div class="plan-grid">
+      <div class="plan-col">
+        <span class="phase-tag">Now — 1 Year</span>
+        <h3>Foundation Phase</h3>
+        <ul class="plan-list">
+          <li>Complete FYP — IDS for Online Game (2027)</li>
+          <li>Graduate with Bachelor CNS — UniSZA</li>
+          <li>Begin self-study for CompTIA Security+</li>
+          <li>Practice on TryHackMe and HackTheBox</li>
+          <li>Strengthen Python scripting for security automation</li>
+          <li>Build GitHub portfolio with security projects</li>
+          <li>Apply for entry-level cybersecurity roles</li>
+        </ul>
+      </div>
+      <div class="plan-col">
+        <span class="phase-tag">1 — 2 Years</span>
+        <h3>Entry Level</h3>
+        <ul class="plan-list">
+          <li>Obtain CompTIA Security+ certification</li>
+          <li>Secure junior Network Security Analyst role</li>
+          <li>Target: NTT Data, CyberSecurity Malaysia, or TM</li>
+          <li>Learn enterprise SIEM tools — Splunk / QRadar</li>
+          <li>Begin CCNA self-study</li>
+          <li>Gain real-world incident response experience</li>
+          <li>Contribute to security monitoring operations</li>
+        </ul>
+      </div>
+      <div class="plan-col">
+        <span class="phase-tag">3 — 5 Years</span>
+        <h3>Senior Level</h3>
+        <ul class="plan-list">
+          <li>Achieve CCNA or CEH certification</li>
+          <li>Progress to Senior Network Security Analyst</li>
+          <li>Lead security projects and mentor junior staff</li>
+          <li>Deep expertise in threat hunting and SIEM</li>
+          <li>Target: Petronas Digital or regional IT firm</li>
+          <li>Contribute to enterprise-level security strategy</li>
+          <li>Explore leadership path toward Security Lead or CISO</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="container">
+    <p class="section-label">Certifications</p>
+    <h2 class="section-title">Certifications Roadmap</h2>
+    <div class="cert-grid">
+      <div class="card">
+        <div class="card-icon">📋</div>
+        <h3>CompTIA Security+</h3>
+        <p>First target certification. Covers core cybersecurity concepts including threat analysis, network security, cryptography, and incident response — the ideal foundation for a Network Security Analyst role and widely recognised in Malaysia's IT industry.</p>
+        <span class="timeline-badge">Target: 2027–2028</span>
+      </div>
+      <div class="card">
+        <div class="card-icon">🌐</div>
+        <h3>Cisco CCNA</h3>
+        <p>Validates network fundamentals and routing/switching knowledge. Essential for understanding enterprise network infrastructure that security analysts are required to protect and monitor on a daily basis.</p>
+        <span class="timeline-badge">Target: 2028–2029</span>
+      </div>
+      <div class="card">
+        <div class="card-icon">⚔️</div>
+        <h3>CEH (Certified Ethical Hacker)</h3>
+        <p>Long-term goal covering offensive security techniques — useful for understanding attacker methodology and strengthening defensive strategies. Recognised globally and valuable for career progression to senior security roles.</p>
+        <span class="timeline-badge">Target: 2029–2030</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <p class="section-label">Tools & Platforms</p>
+    <h2 class="section-title">Tools to Learn & Use</h2>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">🔍</div>
+        <h3>Currently Using</h3>
+        <div class="tag-row" style="margin-top:0.5rem;">
+          <span class="skill-tag">Wireshark</span>
+          <span class="skill-tag">Kali Linux</span>
+          <span class="skill-tag">Burp Suite</span>
+          <span class="skill-tag">Grafana</span>
+          <span class="skill-tag">Prometheus</span>
+          <span class="skill-tag">Unity</span>
+          <span class="skill-tag">Firebase</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-icon">📚</div>
+        <h3>Planned to Learn</h3>
+        <div class="tag-row" style="margin-top:0.5rem;">
+          <span class="skill-tag">Splunk</span>
+          <span class="skill-tag">IBM QRadar</span>
+          <span class="skill-tag">Nessus</span>
+          <span class="skill-tag">Nmap</span>
+          <span class="skill-tag">Metasploit</span>
+          <span class="skill-tag">Microsoft Sentinel</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-icon">🏋️</div>
+        <h3>Practice Platforms</h3>
+        <div class="tag-row" style="margin-top:0.5rem;">
+          <span class="skill-tag">TryHackMe</span>
+          <span class="skill-tag">HackTheBox</span>
+          <span class="skill-tag">OWASP WebGoat</span>
+          <span class="skill-tag">CyberDefenders</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2027 <span>Muhammad Ridhwan Bin Yusof</span> · CSA30203 E-Portfolio · UniSZA</p>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>
